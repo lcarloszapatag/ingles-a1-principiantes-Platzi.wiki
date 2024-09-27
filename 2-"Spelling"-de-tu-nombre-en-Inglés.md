@@ -25,6 +25,9 @@ listend and repeat
 - W /ˈdʌb(ə)l ju/
 - Y  /waɪ/
 - Z  /zend/
+
+![the english alphabet](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/blob/main/docs%20/images/abecedadio%20en%20ingles.jpg?raw=true)
+
   
 ## My name is Sepelled
 
