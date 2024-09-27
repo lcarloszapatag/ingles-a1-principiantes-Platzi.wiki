@@ -8,5 +8,6 @@
  - Tuesday:chooz.day
  - Wednesday : wenz day
  -  Thursday : thuhz·day
+- Friday : frai.day
 
  ## My agenda 
