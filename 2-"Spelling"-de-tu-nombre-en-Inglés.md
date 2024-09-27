@@ -29,7 +29,7 @@ listend and repeat
 ![the english alphabet](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/blob/main/docs%20/images/abecedadio%20en%20ingles.jpg?raw=true)
 
   
-## My name is Sepelled
+## My name is spelled
 
 Name: J-U-A-N D-I-E-G-O // /dʒeɪ/juːeɪ/ɛn//diː//aɪ//iː//dʒiː//oʊ/
 
