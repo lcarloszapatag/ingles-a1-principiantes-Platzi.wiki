@@ -1,2 +1,2 @@
-Si quieres adquirir Platzi y elevar tu nivel de inglés,[utiliza mi referido](https://platzi.com/r/lcarloszapatag) y aprendamos juntos por un mes mas.
+Si quieres adquirir Platzi y elevar tu nivel de inglés,[utiliza mi referido](https://platzi.com/r/lcarloszapatag) y aprendamos juntos por un mes más.
 ![Usa mi referido de platzi](https://static.platzi.com/mf-landings/image/hero-referrals-c3907118351cbb27a514174c479ffb2d.png)
