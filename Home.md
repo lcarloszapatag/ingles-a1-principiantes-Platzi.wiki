@@ -16,7 +16,7 @@ Aprende con la profesora [Gina Pedraza](https://platzi.com/profes/gina-pedraza/)
 9. Describe personas usando "his", "her", "their"
 10. [Usa "who" en preguntas y respuestas](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-10%E2%80%90usa%E2%80%90who%E2%80%90en%E2%80%90preguntas%E2%80%90y%E2%80%90respuestas)
 11. Realiza descripciones usando "there is" y "there are
-12. Proyecto del Curso: [Preséntate en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/blob/main/presentarte-ingles.md)
+12. Proyecto del Curso: [Preséntate en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 ## course project
 
 A short video or audio with the following questions:
