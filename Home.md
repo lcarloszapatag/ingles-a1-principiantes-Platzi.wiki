@@ -20,12 +20,13 @@ Aprende con la profesora [Gina Pedraza](https://platzi.com/profes/gina-pedraza/)
 ## Course Project
 
 A short video or audio with the following questions:
+
+![tenemos que realizar un video respondiendo las siguientes preguntas. muestra tus habilidades en un video con estas preguntas](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/blob/main/docs%20/images/projectquestions.png?raw=true)
+
 - What's your Name?
 - How old are you?
 - What's your job?
 -  What's your favorite food?
 -  What's your favorite animal?
-
-![tenemos que realizar un video respondiendo las siguientes preguntas. muestra tus habilidades en un video con estas preguntas](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/blob/main/docs%20/images/projectquestions.png?raw=true)
 
 
