@@ -21,7 +21,8 @@ Aprende con la profesora [Gina Pedraza](https://platzi.com/profes/gina-pedraza/)
 
 A short video or audio with the following questions:
 - What's your Name?
-- How old are you ?
+- How old are you?
+- What's your job?
 -  What's your favorite food?
 -  What's your favorite animal?
 
